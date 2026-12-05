@@ -26,7 +26,7 @@
 | 🧩 [**MARLClassification**](https://github.com/Ipsedo/MARLClassification) | Image classification with multi-agent reinforcement learning |
 | 💧 [**LiquidNetworks**](https://github.com/Ipsedo/LiquidNetworks) | Liquid Time-constant Networks in PyTorch |
 | 🦿 [**EvoMotion**](https://github.com/Ipsedo/EvoMotion) | Teach robots to walk with LibTorch + Bullet3 |
-| 🎮 [**ArenAI**](https://github.com/Ipsedo/ArenAI) | Desktop game with self-trained SAC agents (LibTorch, Jolt, Vulkan) |
+| 🎮 [**ArenAI**](https://github.com/Ipsedo/ArenAI) | Desktop game with self-trained PPO agents (LibTorch, Jolt, Vulkan) |
 | 🎼 [**MusicDiffusion**](https://github.com/Ipsedo/MusicDiffusion) | Music synthesis with diffusion models |
 | 📐 [**KolmogorovArnoldNetworks**](https://github.com/Ipsedo/KolmogorovArnoldNetworks) | Kolmogorov-Arnold Networks in PyTorch |
 | 📊 [**TabPFN**](https://github.com/Ipsedo/TabPFN) | TabPFN (prior-fitted transformer for tabular data) in PyTorch |
