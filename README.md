@@ -28,10 +28,10 @@
 | 🦿 [**EvoMotion**](https://github.com/Ipsedo/EvoMotion) | Teach robots to walk with LibTorch + Bullet3 |
 | 🎮 [**ArenAI**](https://github.com/Ipsedo/ArenAI) | Desktop game with self-trained PPO agents (LibTorch, Jolt, Vulkan) |
 | 🎼 [**MusicDiffusion**](https://github.com/Ipsedo/MusicDiffusion) | Music synthesis with diffusion models |
+| 🎹 [**MusicGAN**](https://github.com/Ipsedo/MusicGAN) | Music synthesis with GANs (GANSynth preprocessing, ProGAN / DCGAN) |
 | 📐 [**KolmogorovArnoldNetworks**](https://github.com/Ipsedo/KolmogorovArnoldNetworks) | Kolmogorov-Arnold Networks in PyTorch |
 | 📊 [**TabPFN**](https://github.com/Ipsedo/TabPFN) | TabPFN (prior-fitted transformer for tabular data) in PyTorch |
 | 🎓 [**IterativeMachineTeaching**](https://github.com/Ipsedo/IterativeMachineTeaching) | Iterative Machine Teaching algorithm in PyTorch |
-| 💣 [**JPEGrenade**](https://github.com/Ipsedo/JPEGrenade) | A JPEG decompression bomb |
 | 📱 [**Spectrix**](https://github.com/Ipsedo/Spectrix) | Android music visualizer (OpenGL ES, Cardboard VR) |
 
 ### 🛠️ Tech stack
