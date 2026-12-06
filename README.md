@@ -23,10 +23,10 @@
 
 | Project | What it is |
 |---|---|
-| 🧩 [**MARLClassification**](https://github.com/Ipsedo/MARLClassification) | Image classification with multi-agent reinforcement learning |
+| 🎮 [**ArenAI**](https://github.com/Ipsedo/ArenAI) | Desktop game with self-trained PPO agents (LibTorch, Jolt, Vulkan) |
 | 💧 [**LiquidNetworks**](https://github.com/Ipsedo/LiquidNetworks) | Liquid Time-constant Networks in PyTorch |
 | 🦿 [**EvoMotion**](https://github.com/Ipsedo/EvoMotion) | Teach robots to walk with LibTorch + Bullet3 |
-| 🎮 [**ArenAI**](https://github.com/Ipsedo/ArenAI) | Desktop game with self-trained PPO agents (LibTorch, Jolt, Vulkan) |
+| 🧩 [**MARLClassification**](https://github.com/Ipsedo/MARLClassification) | Image classification with multi-agent reinforcement learning |
 | 🎼 [**MusicDiffusion**](https://github.com/Ipsedo/MusicDiffusion) | Music synthesis with diffusion models |
 | 🎹 [**MusicGAN**](https://github.com/Ipsedo/MusicGAN) | Music synthesis with GANs (GANSynth preprocessing, ProGAN / DCGAN) |
 | 📐 [**KolmogorovArnoldNetworks**](https://github.com/Ipsedo/KolmogorovArnoldNetworks) | Kolmogorov-Arnold Networks in PyTorch |
