@@ -1,7 +1,7 @@
-<h1 align="center">Hi, I'm Samuel Berrien 👋</h1>
+<h1 align="center">Hi, I'm Samuel Berrien</h1>
 
 <p align="center">
-  <b>Data scientist & software engineer</b> · Paris 🇫🇷<br/>
+  <b>Data scientist & software engineer</b> · Paris<br/>
   I like reading papers and turning them into working code — from reinforcement learning to generative audio.
 </p>
 
