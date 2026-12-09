@@ -12,14 +12,14 @@
 
 ---
 
-### 🔬 What I work on
+### What I work on
 
 - **Deep reinforcement learning**: multi-agent systems, actor-critic, robots learning to walk, game agents
 - **Generative audio**: music synthesis with diffusion models, GANs and liquid networks
 - **Paper re-implementations**: Liquid Time-constant Networks, Kolmogorov-Arnold Networks, TabPFN, Iterative Machine Teaching
 - **C++ & simulation**: LibTorch, physics engines (Bullet, Jolt), OpenGL / Vulkan
 
-### 🚀 Featured projects
+### Featured projects
 
 | Project | What it is |
 |---|---|
@@ -34,7 +34,7 @@
 | 🎓 [**IterativeMachineTeaching**](https://github.com/Ipsedo/IterativeMachineTeaching) | Iterative Machine Teaching algorithm in PyTorch |
 | 📱 [**Spectrix**](https://github.com/Ipsedo/Spectrix) | Android music visualizer (OpenGL ES, Cardboard VR) |
 
-### 🛠️ Tech stack
+### Tech stack
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
@@ -45,7 +45,7 @@
 ![OpenGL](https://img.shields.io/badge/OpenGL-5586A4?style=flat-square&logo=opengl&logoColor=white)![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
 ![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white)
 
-### 📊 GitHub stats
+### GitHub stats
 
 <p align="center">
   <picture>
