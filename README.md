@@ -57,8 +57,8 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)"
-          srcset="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Ipsedo&theme=github_dark">
-  <img alt="Most commit language"
-       src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Ipsedo&theme=github">
+          srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Ipsedo&layout=compact&hide=jupyter%20notebook&theme=github_dark">
+  <img alt="Top languages"
+       src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ipsedo&layout=compact&hide=jupyter%20notebook&theme=default">
 </picture>
 </p>
