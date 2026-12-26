@@ -57,8 +57,8 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)"
-          srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Ipsedo&layout=compact&hide=jupyter%20notebook&card_width=322&langs_count=8&border_color=2e343b&theme=github_dark">
-  <img alt="Top languages" height="200"
-       src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ipsedo&layout=compact&hide=jupyter%20notebook&card_width=322&langs_count=8&theme=default">
+          srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Ipsedo&exclude=jupyter%20notebook&theme=github_dark">
+  <img alt="Top languages by repo" height="200"
+       src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Ipsedo&exclude=jupyter%20notebook&theme=github">
 </picture>
 </p>
