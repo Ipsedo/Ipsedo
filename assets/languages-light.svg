@@ -5,8 +5,8 @@
 <text x="30" y="40" style="font-size: 22px; fill: #0366d6">Top Languages</text>
 <rect x="30" y="62.0" width="14" height="14" fill="#3572A5"/>
 <text class="row" x="50" y="74.0">Python</text>
-<text class="row num" x="178" y="74.0">19 repos</text>
-<text class="row num" x="226" y="74.0">26.7%</text>
+<text class="row num" x="178" y="74.0">20 repos</text>
+<text class="row num" x="226" y="74.0">26.8%</text>
 <rect x="30" y="87.2" width="14" height="14" fill="#f34b7d"/>
 <text class="row" x="50" y="99.2">C++</text>
 <text class="row num" x="178" y="99.2">7 repos</text>
@@ -24,10 +24,10 @@
 <text class="row num" x="178" y="174.8">2 repos</text>
 <text class="row num" x="226" y="174.8">0.6%</text>
 <g transform="translate(280,117) rotate(-90)" fill="none">
-<circle r="28" stroke="#3572A5" stroke-width="18" stroke-dasharray="88.84 87.09" stroke-dashoffset="-0.00"/>
-<circle r="28" stroke="#f34b7d" stroke-width="18" stroke-dasharray="31.78 144.15" stroke-dashoffset="-90.34"/>
-<circle r="28" stroke="#b07219" stroke-width="18" stroke-dasharray="27.03 148.90" stroke-dashoffset="-123.63"/>
-<circle r="28" stroke="#ef7a08" stroke-width="18" stroke-dasharray="12.76 163.16" stroke-dashoffset="-152.15"/>
-<circle r="28" stroke="#f1e05a" stroke-width="18" stroke-dasharray="8.01 167.92" stroke-dashoffset="-166.42"/>
+<circle r="28" stroke="#3572A5" stroke-width="18" stroke-dasharray="91.09 84.83" stroke-dashoffset="-0.00"/>
+<circle r="28" stroke="#f34b7d" stroke-width="18" stroke-dasharray="30.91 145.02" stroke-dashoffset="-92.59"/>
+<circle r="28" stroke="#b07219" stroke-width="18" stroke-dasharray="26.28 149.65" stroke-dashoffset="-125.00"/>
+<circle r="28" stroke="#ef7a08" stroke-width="18" stroke-dasharray="12.39 163.54" stroke-dashoffset="-152.78"/>
+<circle r="28" stroke="#f1e05a" stroke-width="18" stroke-dasharray="7.76 168.17" stroke-dashoffset="-166.67"/>
 </g>
 </svg>
