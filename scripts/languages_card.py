@@ -15,6 +15,7 @@ from pathlib import Path
 
 USER = "Ipsedo"
 EXCLUDED = {"Jupyter Notebook"}
+EXCLUDED_REPOS = {USER}  # the profile repo only holds this script
 TOP = 5
 ASSETS = Path(__file__).resolve().parent.parent / "assets"
 
@@ -30,6 +31,7 @@ query($login: String!, $cursor: String) {
     repositories(first: 100, after: $cursor, ownerAffiliations: OWNER, isFork: false, privacy: PUBLIC) {
       pageInfo { hasNextPage endCursor }
       nodes {
+        name
         primaryLanguage { name }
         languages(first: 100) { edges { size node { name color } } }
       }
@@ -52,7 +54,7 @@ def fetch_repos(token):
         if result.get("errors"):
             raise RuntimeError(result["errors"])
         page = result["data"]["user"]["repositories"]
-        repos += page["nodes"]
+        repos += [repo for repo in page["nodes"] if repo["name"] not in EXCLUDED_REPOS]
         if not page["pageInfo"]["hasNextPage"]:
             return repos
         cursor = page["pageInfo"]["endCursor"]
