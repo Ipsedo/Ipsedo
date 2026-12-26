@@ -57,8 +57,8 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)"
-          srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Ipsedo&exclude=jupyter%20notebook&theme=github_dark">
-  <img alt="Top languages by repo" height="200"
-       src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Ipsedo&exclude=jupyter%20notebook&theme=github">
+          srcset="https://raw.githubusercontent.com/Ipsedo/Ipsedo/master/assets/languages-dark.svg">
+  <img alt="Top languages: number of repos and share of code" height="200"
+       src="https://raw.githubusercontent.com/Ipsedo/Ipsedo/master/assets/languages-light.svg">
 </picture>
 </p>

@@ -1,0 +1,27 @@
+name: Update languages card
+
+on:
+  schedule:
+    - cron: "17 4 * * 1" # every Monday
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - name: Generate the cards
+        run: python3 scripts/languages_card.py
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+      - name: Commit if they changed
+        run: |
+          git add assets
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update languages card"
+          git push
